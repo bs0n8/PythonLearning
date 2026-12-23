@@ -1,2 +1,1 @@
-# PythonLearning
-#idk
+fuck you
